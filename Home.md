@@ -3,7 +3,7 @@ The _Arduino solar meter_ is a program that runs on an [Arduino](www.Arduino.cc)
 This program started in 2009 when I got my first set of solar panels and wanted to log the production of the set. In the last 3 years, several additions and improvements were made. Because many people that also use this program ask for more documentation, I have created this project page.
 
 The program can read information from various devices in your meter cabinet at home.
-It will store this information on the onboard SD card and can send it to different websites to make nice graphics.
+It can send data to different websites to make nice graphics.
 
 The most simple form of the _Arduino solar meter_ (V8.x) can read pulse information from 3 kWh meters via the S0 interface and send this information to 3 different systems on [pvoutput.org](www.pvoutput.org)
 
